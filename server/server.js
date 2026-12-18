@@ -14,7 +14,7 @@ const productRouter = require("./routes/productRoutes");
 const { stripeWebhooks } = require("./controllers/orderControllers");
 
 app.use(cors({
-    origin:"https://client-nine-wheat-20.vercel.app",
+    origin:["http://localhost:5173","https://client-nine-wheat-20.vercel.app"],
     credentials:true
 }));
 app.use(express.json());
